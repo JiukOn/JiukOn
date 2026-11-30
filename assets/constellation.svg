@@ -45,153 +45,153 @@
 
         <g class="main-container">
             
-            <line x1="515.2250602387984" y1="150" x2="519.0651891913315" y2="236.50592355250654" 
-                stroke="url(#lineGrad)" stroke-width="1.3114723635433627" opacity="0.15">
+            <line x1="536.4238595797458" y1="150" x2="521.1282669651731" y2="238.0048372937851" 
+                stroke="url(#lineGrad)" stroke-width="0.5476174219774661" opacity="0.15">
                 <animate attributeName="stroke-dasharray" from="0, 500" to="500, 0" dur="10s" repeatCount="indefinite" />
             </line>
         
-            <line x1="519.0651891913315" y1="236.50592355250654" x2="441.9713844401294" y2="279.17463892383984" 
-                stroke="url(#lineGrad)" stroke-width="1.4134600151647518" opacity="0.15">
+            <line x1="521.1282669651731" y1="238.0048372937851" x2="438.6838197004228" y2="269.05655504704697" 
+                stroke="url(#lineGrad)" stroke-width="1.7762847798750463" opacity="0.15">
                 <animate attributeName="stroke-dasharray" from="0, 500" to="500, 0" dur="11s" repeatCount="indefinite" />
             </line>
         
-            <line x1="441.9713844401294" y1="279.17463892383984" x2="354.4641565776992" y2="290.1449156522052" 
-                stroke="url(#lineGrad)" stroke-width="0.41355994833038334" opacity="0.15">
+            <line x1="438.6838197004228" y1="269.05655504704697" x2="360.0845573767672" y2="272.8471006405871" 
+                stroke="url(#lineGrad)" stroke-width="1.4426351141658116" opacity="0.15">
                 <animate attributeName="stroke-dasharray" from="0, 500" to="500, 0" dur="12s" repeatCount="indefinite" />
             </line>
         
-            <line x1="354.4641565776992" y1="290.1449156522052" x2="301.5831138256998" y2="221.50405327949193" 
-                stroke="url(#lineGrad)" stroke-width="0.7113574752292839" opacity="0.15">
+            <line x1="360.0845573767672" y1="272.8471006405871" x2="286.2792818235554" y2="232.6229380704993" 
+                stroke="url(#lineGrad)" stroke-width="0.23865839516974408" opacity="0.15">
                 <animate attributeName="stroke-dasharray" from="0, 500" to="500, 0" dur="13s" repeatCount="indefinite" />
             </line>
         
-            <line x1="301.5831138256998" y1="221.50405327949193" x2="269.32254957809073" y2="150.00000000000003" 
-                stroke="url(#lineGrad)" stroke-width="0.8149136247142059" opacity="0.15">
+            <line x1="286.2792818235554" y1="232.6229380704993" x2="272.3319139154588" y2="150.00000000000003" 
+                stroke="url(#lineGrad)" stroke-width="1.0488339321898774" opacity="0.15">
                 <animate attributeName="stroke-dasharray" from="0, 500" to="500, 0" dur="14s" repeatCount="indefinite" />
             </line>
         
-            <line x1="269.32254957809073" y1="150.00000000000003" x2="292.3762094163529" y2="71.8067391158375" 
-                stroke="url(#lineGrad)" stroke-width="0.9954570712931838" opacity="0.15">
+            <line x1="272.3319139154588" y1="150.00000000000003" x2="286.01289037236677" y2="67.18351721111513" 
+                stroke="url(#lineGrad)" stroke-width="1.0841878630072523" opacity="0.15">
                 <animate attributeName="stroke-dasharray" from="0, 500" to="500, 0" dur="15s" repeatCount="indefinite" />
             </line>
         
-            <line x1="292.3762094163529" y1="71.8067391158375" x2="365.8898816608852" y2="45.01985033660658" 
-                stroke="url(#lineGrad)" stroke-width="0.8033562999765529" opacity="0.15">
+            <line x1="286.01289037236677" y1="67.18351721111513" x2="353.948686065163" y2="8.26862923746279" 
+                stroke="url(#lineGrad)" stroke-width="1.6855563155748743" opacity="0.15">
                 <animate attributeName="stroke-dasharray" from="0, 500" to="500, 0" dur="16s" repeatCount="indefinite" />
             </line>
         
-            <line x1="365.8898816608852" y1="45.01985033660658" x2="445.1500529299446" y2="11.042425394918155" 
-                stroke="url(#lineGrad)" stroke-width="0.2860499026570573" opacity="0.15">
+            <line x1="353.948686065163" y1="8.26862923746279" x2="442.1135866087598" y2="20.387707802815555" 
+                stroke="url(#lineGrad)" stroke-width="1.1017133323710282" opacity="0.15">
                 <animate attributeName="stroke-dasharray" from="0, 500" to="500, 0" dur="17s" repeatCount="indefinite" />
             </line>
         
-            <line x1="445.1500529299446" y1="11.042425394918155" x2="518.097477955884" y2="64.19715981487465" 
-                stroke="url(#lineGrad)" stroke-width="0.2925295596536328" opacity="0.15">
+            <line x1="442.1135866087598" y1="20.387707802815555" x2="514.5679119722645" y2="66.76153960737523" 
+                stroke="url(#lineGrad)" stroke-width="0.5235508440035304" opacity="0.15">
                 <animate attributeName="stroke-dasharray" from="0, 500" to="500, 0" dur="18s" repeatCount="indefinite" />
             </line>
         
-            <line x1="518.097477955884" y1="64.19715981487465" x2="515.2250602387984" y2="150" 
-                stroke="url(#lineGrad)" stroke-width="0.16722222246462604" opacity="0.15">
+            <line x1="514.5679119722645" y1="66.76153960737523" x2="536.4238595797458" y2="150" 
+                stroke="url(#lineGrad)" stroke-width="1.9935032040630314" opacity="0.15">
                 <animate attributeName="stroke-dasharray" from="0, 500" to="500, 0" dur="19s" repeatCount="indefinite" />
             </line>
         
             
             <g class="star-group" style="animation-delay: 0s">
-                <circle cx="515.2250602387984" cy="150" r="4.1588830833596715" fill="#8b5cf6" filter="url(#glow)">
-                    <animate attributeName="r" values="4.1588830833596715;6.238324625039507;4.1588830833596715" dur="3s" repeatCount="indefinite" />
-                    <animate attributeName="opacity" values="1;1;1" dur="3s" repeatCount="indefinite" />
+                <circle cx="536.4238595797458" cy="150" r="2.7725887222397816" fill="#8b5cf6" filter="url(#glow)">
+                    <animate attributeName="r" values="2.7725887222397816;4.158883083359672;2.7725887222397816" dur="3s" repeatCount="indefinite" />
+                    <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite" />
                 </circle>
-                <text x="515.2250602387984" y="169.15888308335968" text-anchor="middle" fill="#e6edf3" font-size="12.622944727086725" font-family="'Courier New', Courier, monospace" class="star-label">
+                <text x="536.4238595797458" y="167.7725887222398" text-anchor="middle" fill="#e6edf3" font-size="11.095234843954932" font-family="'Courier New', Courier, monospace" class="star-label">
                     JIUKBLOCKER
                 </text>
             </g>
         
             <g class="star-group" style="animation-delay: 1.5s">
-                <circle cx="519.0651891913315" cy="236.50592355250654" r="3.5999999999999996" fill="#00d4ff" filter="url(#glow)">
+                <circle cx="521.1282669651731" cy="238.0048372937851" r="3.5999999999999996" fill="#00d4ff" filter="url(#glow)">
                     <animate attributeName="r" values="3.5999999999999996;5.3999999999999995;3.5999999999999996" dur="3s" repeatCount="indefinite" />
                     <animate attributeName="opacity" values="1;1;1" dur="3s" repeatCount="indefinite" />
                 </circle>
-                <text x="519.0651891913315" y="255.10592355250654" text-anchor="middle" fill="#e6edf3" font-size="12.826920030329504" font-family="'Courier New', Courier, monospace" class="star-label">
+                <text x="521.1282669651731" y="256.60483729378507" text-anchor="middle" fill="#e6edf3" font-size="13.552569559750093" font-family="'Courier New', Courier, monospace" class="star-label">
                     JIUKON
                 </text>
             </g>
         
             <g class="star-group" style="animation-delay: 3s">
-                <circle cx="441.9713844401294" cy="279.17463892383984" r="2.4000000000000004" fill="#8b5cf6" filter="url(#glow)">
-                    <animate attributeName="r" values="2.4000000000000004;3.6000000000000005;2.4000000000000004" dur="3s" repeatCount="indefinite" />
-                    <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite" />
+                <circle cx="438.6838197004228" cy="269.05655504704697" r="3.5999999999999996" fill="#8b5cf6" filter="url(#glow)">
+                    <animate attributeName="r" values="3.5999999999999996;5.3999999999999995;3.5999999999999996" dur="3s" repeatCount="indefinite" />
+                    <animate attributeName="opacity" values="1;1;1" dur="3s" repeatCount="indefinite" />
                 </circle>
-                <text x="441.9713844401294" y="296.5746389238398" text-anchor="middle" fill="#e6edf3" font-size="10.827119896660767" font-family="'Courier New', Courier, monospace" class="star-label">
+                <text x="438.6838197004228" y="287.656555047047" text-anchor="middle" fill="#e6edf3" font-size="12.885270228331624" font-family="'Courier New', Courier, monospace" class="star-label">
                     JIUKGENIUS
                 </text>
             </g>
         
             <g class="star-group" style="animation-delay: 4.5s">
-                <circle cx="354.4641565776992" cy="290.1449156522052" r="2.4000000000000004" fill="#00d4ff" filter="url(#glow)">
+                <circle cx="360.0845573767672" cy="272.8471006405871" r="2.4000000000000004" fill="#00d4ff" filter="url(#glow)">
                     <animate attributeName="r" values="2.4000000000000004;3.6000000000000005;2.4000000000000004" dur="3s" repeatCount="indefinite" />
                     <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite" />
                 </circle>
-                <text x="354.4641565776992" y="307.5449156522052" text-anchor="middle" fill="#e6edf3" font-size="11.422714950458568" font-family="'Courier New', Courier, monospace" class="star-label">
+                <text x="360.0845573767672" y="290.24710064058706" text-anchor="middle" fill="#e6edf3" font-size="10.477316790339488" font-family="'Courier New', Courier, monospace" class="star-label">
                     IDLE-SENIOR-SUPREMACY-ISS-
                 </text>
             </g>
         
             <g class="star-group" style="animation-delay: 6s">
-                <circle cx="301.5831138256998" cy="221.50405327949193" r="2.4000000000000004" fill="#8b5cf6" filter="url(#glow)">
-                    <animate attributeName="r" values="2.4000000000000004;3.6000000000000005;2.4000000000000004" dur="3s" repeatCount="indefinite" />
-                    <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite" />
+                <circle cx="286.2792818235554" cy="232.6229380704993" r="3.5999999999999996" fill="#8b5cf6" filter="url(#glow)">
+                    <animate attributeName="r" values="3.5999999999999996;5.3999999999999995;3.5999999999999996" dur="3s" repeatCount="indefinite" />
+                    <animate attributeName="opacity" values="1;1;1" dur="3s" repeatCount="indefinite" />
                 </circle>
-                <text x="301.5831138256998" y="238.90405327949193" text-anchor="middle" fill="#e6edf3" font-size="11.629827249428413" font-family="'Courier New', Courier, monospace" class="star-label">
+                <text x="286.2792818235554" y="251.22293807049928" text-anchor="middle" fill="#e6edf3" font-size="12.097667864379755" font-family="'Courier New', Courier, monospace" class="star-label">
                     KNOWLEDGEGRAPH
                 </text>
             </g>
         
             <g class="star-group" style="animation-delay: 7.5s">
-                <circle cx="269.32254957809073" cy="150.00000000000003" r="2.4000000000000004" fill="#00d4ff" filter="url(#glow)">
-                    <animate attributeName="r" values="2.4000000000000004;3.6000000000000005;2.4000000000000004" dur="3s" repeatCount="indefinite" />
-                    <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite" />
+                <circle cx="272.3319139154588" cy="150.00000000000003" r="3.5999999999999996" fill="#00d4ff" filter="url(#glow)">
+                    <animate attributeName="r" values="3.5999999999999996;5.3999999999999995;3.5999999999999996" dur="3s" repeatCount="indefinite" />
+                    <animate attributeName="opacity" values="1;1;1" dur="3s" repeatCount="indefinite" />
                 </circle>
-                <text x="269.32254957809073" y="167.40000000000003" text-anchor="middle" fill="#e6edf3" font-size="11.990914142586368" font-family="'Courier New', Courier, monospace" class="star-label">
+                <text x="272.3319139154588" y="168.60000000000002" text-anchor="middle" fill="#e6edf3" font-size="12.168375726014505" font-family="'Courier New', Courier, monospace" class="star-label">
                     FEEDBACKHUB
                 </text>
             </g>
         
             <g class="star-group" style="animation-delay: 9s">
-                <circle cx="292.3762094163529" cy="71.8067391158375" r="2.4000000000000004" fill="#8b5cf6" filter="url(#glow)">
-                    <animate attributeName="r" values="2.4000000000000004;3.6000000000000005;2.4000000000000004" dur="3s" repeatCount="indefinite" />
-                    <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite" />
+                <circle cx="286.01289037236677" cy="67.18351721111513" r="3.5999999999999996" fill="#8b5cf6" filter="url(#glow)">
+                    <animate attributeName="r" values="3.5999999999999996;5.3999999999999995;3.5999999999999996" dur="3s" repeatCount="indefinite" />
+                    <animate attributeName="opacity" values="1;1;1" dur="3s" repeatCount="indefinite" />
                 </circle>
-                <text x="292.3762094163529" y="89.20673911583751" text-anchor="middle" fill="#e6edf3" font-size="11.606712599953106" font-family="'Courier New', Courier, monospace" class="star-label">
+                <text x="286.01289037236677" y="85.78351721111513" text-anchor="middle" fill="#e6edf3" font-size="13.37111263114975" font-family="'Courier New', Courier, monospace" class="star-label">
                     VTT-COALIZAO
                 </text>
             </g>
         
             <g class="star-group" style="animation-delay: 10.5s">
-                <circle cx="365.8898816608852" cy="45.01985033660658" r="2.4000000000000004" fill="#00d4ff" filter="url(#glow)">
-                    <animate attributeName="r" values="2.4000000000000004;3.6000000000000005;2.4000000000000004" dur="3s" repeatCount="indefinite" />
-                    <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite" />
+                <circle cx="353.948686065163" cy="8.26862923746279" r="3.5999999999999996" fill="#00d4ff" filter="url(#glow)">
+                    <animate attributeName="r" values="3.5999999999999996;5.3999999999999995;3.5999999999999996" dur="3s" repeatCount="indefinite" />
+                    <animate attributeName="opacity" values="1;1;1" dur="3s" repeatCount="indefinite" />
                 </circle>
-                <text x="365.8898816608852" y="62.41985033660658" text-anchor="middle" fill="#e6edf3" font-size="10.572099805314114" font-family="'Courier New', Courier, monospace" class="star-label">
+                <text x="353.948686065163" y="26.86862923746279" text-anchor="middle" fill="#e6edf3" font-size="12.203426664742057" font-family="'Courier New', Courier, monospace" class="star-label">
                     JIUKINVEST
                 </text>
             </g>
         
             <g class="star-group" style="animation-delay: 12s">
-                <circle cx="445.1500529299446" cy="11.042425394918155" r="2.4000000000000004" fill="#8b5cf6" filter="url(#glow)">
+                <circle cx="442.1135866087598" cy="20.387707802815555" r="2.4000000000000004" fill="#8b5cf6" filter="url(#glow)">
                     <animate attributeName="r" values="2.4000000000000004;3.6000000000000005;2.4000000000000004" dur="3s" repeatCount="indefinite" />
                     <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite" />
                 </circle>
-                <text x="445.1500529299446" y="28.442425394918153" text-anchor="middle" fill="#e6edf3" font-size="10.585059119307266" font-family="'Courier New', Courier, monospace" class="star-label">
+                <text x="442.1135866087598" y="37.787707802815554" text-anchor="middle" fill="#e6edf3" font-size="11.04710168800706" font-family="'Courier New', Courier, monospace" class="star-label">
                     JIUKIND
                 </text>
             </g>
         
             <g class="star-group" style="animation-delay: 13.5s">
-                <circle cx="518.097477955884" cy="64.19715981487465" r="2.4000000000000004" fill="#00d4ff" filter="url(#glow)">
-                    <animate attributeName="r" values="2.4000000000000004;3.6000000000000005;2.4000000000000004" dur="3s" repeatCount="indefinite" />
-                    <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite" />
+                <circle cx="514.5679119722645" cy="66.76153960737523" r="3.5999999999999996" fill="#00d4ff" filter="url(#glow)">
+                    <animate attributeName="r" values="3.5999999999999996;5.3999999999999995;3.5999999999999996" dur="3s" repeatCount="indefinite" />
+                    <animate attributeName="opacity" values="1;1;1" dur="3s" repeatCount="indefinite" />
                 </circle>
-                <text x="518.097477955884" y="81.59715981487466" text-anchor="middle" fill="#e6edf3" font-size="10.334444444929252" font-family="'Courier New', Courier, monospace" class="star-label">
+                <text x="514.5679119722645" y="85.36153960737522" text-anchor="middle" fill="#e6edf3" font-size="13.987006408126064" font-family="'Courier New', Courier, monospace" class="star-label">
                     JIUKISIDIAN
                 </text>
             </g>
