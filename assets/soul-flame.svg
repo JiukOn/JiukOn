@@ -24,12 +24,12 @@
                 </defs>
                 
                 <path fill="url(#flameGrad-0)" filter="url(#flameBlur)">
-                    <animate attributeName="d" dur="2.124442050472214s" repeatCount="indefinite" begin="-1.036795129415741s"
+                    <animate attributeName="d" dur="2.2472684349399383s" repeatCount="indefinite" begin="-1.324303052219142s"
                         values="
-                            M0,0 Q-12,-42.10429202849165 0,-84.2085840569833 Q12,-42.10429202849165 0,0;
-                            M0,0 Q-18,-42.10429202849165 -3,-92.62944246268164 Q12,-42.10429202849165 0,0;
-                            M0,0 Q-12,-42.10429202849165 3,-75.78772565128497 Q18,-42.10429202849165 0,0;
-                            M0,0 Q-12,-42.10429202849165 0,-84.2085840569833 Q12,-42.10429202849165 0,0
+                            M0,0 Q-12,-41.7660187764129 0,-83.5320375528258 Q12,-41.7660187764129 0,0;
+                            M0,0 Q-18,-41.7660187764129 -3,-91.88524130810839 Q12,-41.7660187764129 0,0;
+                            M0,0 Q-12,-41.7660187764129 3,-75.17883379754322 Q18,-41.7660187764129 0,0;
+                            M0,0 Q-12,-41.7660187764129 0,-83.5320375528258 Q12,-41.7660187764129 0,0
                         "
                     />
                 </path>
@@ -38,7 +38,7 @@
                     Python
                 </text>
                 <text y="35" text-anchor="middle" fill="#6e7681" font-size="11" font-family="'Courier New', Courier, monospace" font-weight="bold">
-                    35.1%
+                    34.8%
                 </text>
             </g>
         
@@ -52,12 +52,12 @@
                 </defs>
                 
                 <path fill="url(#flameGrad-1)" filter="url(#flameBlur)">
-                    <animate attributeName="d" dur="1.7147219393351991s" repeatCount="indefinite" begin="-0.6246440389431225s"
+                    <animate attributeName="d" dur="1.5425942075258352s" repeatCount="indefinite" begin="-1.8065541427087646s"
                         values="
-                            M0,0 Q-12,-34.972131970701625 0,-69.94426394140325 Q12,-34.972131970701625 0,0;
-                            M0,0 Q-18,-34.972131970701625 -3,-76.93869033554358 Q12,-34.972131970701625 0,0;
-                            M0,0 Q-12,-34.972131970701625 3,-62.94983754726292 Q18,-34.972131970701625 0,0;
-                            M0,0 Q-12,-34.972131970701625 0,-69.94426394140325 Q12,-34.972131970701625 0,0
+                            M0,0 Q-12,-34.69115974093819 0,-69.38231948187638 Q12,-34.69115974093819 0,0;
+                            M0,0 Q-18,-34.69115974093819 -3,-76.32055143006403 Q12,-34.69115974093819 0,0;
+                            M0,0 Q-12,-34.69115974093819 3,-62.444087533688744 Q18,-34.69115974093819 0,0;
+                            M0,0 Q-12,-34.69115974093819 0,-69.38231948187638 Q12,-34.69115974093819 0,0
                         "
                     />
                 </path>
@@ -66,7 +66,7 @@
                     JavaScript
                 </text>
                 <text y="35" text-anchor="middle" fill="#6e7681" font-size="11" font-family="'Courier New', Courier, monospace" font-weight="bold">
-                    29.1%
+                    28.9%
                 </text>
             </g>
         
@@ -80,7 +80,7 @@
                 </defs>
                 
                 <path fill="url(#flameGrad-2)" filter="url(#flameBlur)">
-                    <animate attributeName="d" dur="1.7242319883865327s" repeatCount="indefinite" begin="-1.561588214190882s"
+                    <animate attributeName="d" dur="1.6960887759504988s" repeatCount="indefinite" begin="-1.1245518578173095s"
                         values="
                             M0,0 Q-12,-15 0,-30 Q12,-15 0,0;
                             M0,0 Q-18,-15 -3,-33 Q12,-15 0,0;
@@ -94,7 +94,7 @@
                     TypeScript
                 </text>
                 <text y="35" text-anchor="middle" fill="#6e7681" font-size="11" font-family="'Courier New', Courier, monospace" font-weight="bold">
-                    10.4%
+                    11.1%
                 </text>
             </g>
         
@@ -108,7 +108,7 @@
                 </defs>
                 
                 <path fill="url(#flameGrad-3)" filter="url(#flameBlur)">
-                    <animate attributeName="d" dur="1.6181468818030802s" repeatCount="indefinite" begin="-0.6112493499014047s"
+                    <animate attributeName="d" dur="1.736388266668888s" repeatCount="indefinite" begin="-0.7997181016828798s"
                         values="
                             M0,0 Q-12,-15 0,-30 Q12,-15 0,0;
                             M0,0 Q-18,-15 -3,-33 Q12,-15 0,0;
@@ -122,7 +122,7 @@
                     C#
                 </text>
                 <text y="35" text-anchor="middle" fill="#6e7681" font-size="11" font-family="'Courier New', Courier, monospace" font-weight="bold">
-                    10.0%
+                    9.9%
                 </text>
             </g>
         
@@ -136,7 +136,7 @@
                 </defs>
                 
                 <path fill="url(#flameGrad-4)" filter="url(#flameBlur)">
-                    <animate attributeName="d" dur="1.5976249319472686s" repeatCount="indefinite" begin="-1.2234062648790496s"
+                    <animate attributeName="d" dur="1.8507360234346197s" repeatCount="indefinite" begin="-0.6253572549879416s"
                         values="
                             M0,0 Q-12,-15 0,-30 Q12,-15 0,0;
                             M0,0 Q-18,-15 -3,-33 Q12,-15 0,0;
@@ -164,7 +164,7 @@
                 </defs>
                 
                 <path fill="url(#flameGrad-5)" filter="url(#flameBlur)">
-                    <animate attributeName="d" dur="2.2295795970723686s" repeatCount="indefinite" begin="-1.7374057697541772s"
+                    <animate attributeName="d" dur="1.9283931722917123s" repeatCount="indefinite" begin="-0.2666943366768475s"
                         values="
                             M0,0 Q-12,-15 0,-30 Q12,-15 0,0;
                             M0,0 Q-18,-15 -3,-33 Q12,-15 0,0;
@@ -192,7 +192,7 @@
                 </defs>
                 
                 <path fill="url(#flameGrad-6)" filter="url(#flameBlur)">
-                    <animate attributeName="d" dur="1.927985672472914s" repeatCount="indefinite" begin="-0.7177939192179936s"
+                    <animate attributeName="d" dur="1.601385633687482s" repeatCount="indefinite" begin="-0.9030848222872678s"
                         values="
                             M0,0 Q-12,-15 0,-30 Q12,-15 0,0;
                             M0,0 Q-18,-15 -3,-33 Q12,-15 0,0;
@@ -220,7 +220,7 @@
                 </defs>
                 
                 <path fill="url(#flameGrad-7)" filter="url(#flameBlur)">
-                    <animate attributeName="d" dur="1.9469545204689522s" repeatCount="indefinite" begin="-1.693584666864842s"
+                    <animate attributeName="d" dur="2.023060314145047s" repeatCount="indefinite" begin="-0.20172665983172822s"
                         values="
                             M0,0 Q-12,-15 0,-30 Q12,-15 0,0;
                             M0,0 Q-18,-15 -3,-33 Q12,-15 0,0;
